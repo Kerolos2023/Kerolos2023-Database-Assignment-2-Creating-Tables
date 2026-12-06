@@ -1,2 +1,5 @@
-# Kerolos2023-Database-Assignment-2-Creating-Tables
-Assignment repo for assignment/1-12 (Database Assignment 2 : Creating Tables)
+# BidNile Online Auctions — Database Design & SQL Server DDL
+
+* **Student Name:** kerolos saleh khallaf
+* **Track:** Backend .NET Diploma — Cycle 1
+* **Group / ID:** `[2/ 30310272701418]`
